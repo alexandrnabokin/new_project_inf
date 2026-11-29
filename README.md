@@ -46,4 +46,26 @@
 └── docs/
     ├── model_card.md          # описание выбранной модели
     └── model_comparison.md    # сравнительная таблица готовых моделей
+
+## ⚙️ Требования
+
+- Python 3.10+
+- pip / venv
+- (опционально) GPU с CUDA для ускорения инференса
+- Git
+
+## 🚀 Быстрый старт
+
+```bash
+# 1. Клонировать репозиторий
+git clone https://github.com/[ваш-username]/[название-репозитория].git
+cd [название-репозитория]
+
+# 2. Создать виртуальное окружение
+python -m venv venv
+source venv/bin/activate        # Linux / macOS
+# venv\Scripts\activate         # Windows
+
+# 3. Установить зависимости
+pip install -r requirements.txt
 ```
