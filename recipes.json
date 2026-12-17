@@ -185,6 +185,267 @@
           "url": "https://www.bbcgoodfood.com/recipes/1558/cheesy-corn-cakes"
         }
       ]
+    },
+    {
+      "recipe_id": "R11",
+      "name": "Овощной салат",
+      "servings": 2,
+      "cooking_time": 10,
+      "instructions": [
+        "Вымыть овощи и зелень, обсушить.",
+        "Нарезать огурцы полукружьями, томаты дольками, зелень мелко порубить.",
+        "Соединить в миске, по желанию добавить масло и соль. Перемешать перед подачей."
+      ],
+      "sources": [
+        {
+          "title": "Овощной салат (адаптация)",
+          "url": "https://www.russianfood.com/recipes/recipe.php?rid=107317"
+        }
+      ]
+    },
+    {
+      "recipe_id": "R12",
+      "name": "Салат из капусты и моркови",
+      "servings": 2,
+      "cooking_time": 15,
+      "instructions": [
+        "Снять наружные листья капусты, морковь вымыть и очистить.",
+        "Тонко нашинковать капусту, по желанию посолить и слегка помять руками.",
+        "Натереть морковь, смешать с капустой и заправить маслом."
+      ],
+      "sources": [
+        {
+          "title": "Салат из капусты и моркови (адаптация)",
+          "url": "https://m.povar.ru/recipes/salat_iz_kapusty_i_morkovi-49129.html"
+        }
+      ]
+    },
+    {
+      "recipe_id": "R13",
+      "name": "Салат с яйцом и огурцом",
+      "servings": 2,
+      "cooking_time": 20,
+      "instructions": [
+        "Яйца залить водой и варить 10 минут после закипания. Остудить и очистить.",
+        "Вымыть огурцы, нарезать вместе с яйцами кубиками.",
+        "Заправить сметаной, по желанию добавить соль и рубленую зелень."
+      ],
+      "sources": [
+        {
+          "title": "Салат с яйцом и огурцом (адаптация)",
+          "url": "https://www.saechka.ru/recipes/recipe_6124"
+        }
+      ]
+    },
+    {
+      "recipe_id": "R14",
+      "name": "Салат с курицей и кукурузой",
+      "servings": 2,
+      "cooking_time": 45,
+      "instructions": [
+        "Куриное филе опустить в кипящую воду. Варить при слабом кипении около 20–25 минут до температуры 74 °C в центре самой толстой части.",
+        "Остудить филе. Слить жидкость с консервированной кукурузы, вымыть огурец.",
+        "Нарезать курицу и огурец кубиками, добавить кукурузу. Перемешать со сметаной, при желании посолить."
+      ],
+      "sources": [
+        {
+          "title": "Салат с курицей и кукурузой (адаптация)",
+          "url": "https://sys.dauken.ru/salads/salad_with_chicken_and_corn"
+        }
+      ]
+    },
+    {
+      "recipe_id": "R15",
+      "name": "Тушёная капуста",
+      "servings": 2,
+      "cooking_time": 40,
+      "instructions": [
+        "Очистить лук и морковь, нарезать лук кубиками, морковь натереть. Капусту нашинковать.",
+        "Припустить лук и морковь в сотейнике с двумя ложками воды или обжарить на масле 5 минут.",
+        "Добавить капусту и 70 мл воды. Тушить под крышкой 25 минут до мягкости, периодически перемешивая. По желанию посолить."
+      ],
+      "sources": [
+        {
+          "title": "Тушёная капуста (адаптация)",
+          "url": "https://www.gotovim.ru/recepts/garnish/cabbage/46772.shtml"
+        }
+      ]
+    },
+    {
+      "recipe_id": "R16",
+      "name": "Рис с курицей",
+      "servings": 2,
+      "cooking_time": 40,
+      "instructions": [
+        "Промыть рис, очистить и измельчить лук и морковь. Куриное филе нарезать кубиками по 2 см.",
+        "Потушить курицу с овощами в глубокой сковороде 7 минут с небольшим количеством воды или масла.",
+        "Добавить рис и 300 мл кипятка, по желанию посолить. Накрыть и готовить на слабом огне около 20 минут до мягкости риса и температуры 74 °C внутри курицы.",
+        "Снять с огня и оставить под крышкой на 5 минут."
+      ],
+      "sources": [
+        {
+          "title": "Рис с курицей (адаптация)",
+          "url": "https://food.ru/recipes/174055-sochnyi-ris-s-kuritsei-1688115053"
+        }
+      ]
+    },
+    {
+      "recipe_id": "R17",
+      "name": "Рис с овощами",
+      "servings": 2,
+      "cooking_time": 30,
+      "instructions": [
+        "Отварить рис по инструкции на упаковке.",
+        "Вымыть овощи, удалить семена перца и нарезать мякоть полосками. Брокколи разделить на мелкие соцветия.",
+        "Потушить овощи под крышкой с 50 мл воды 7–9 минут. При желании добавить масло и соль.",
+        "Смешать с рисом и прогреть 2 минуты."
+      ],
+      "sources": [
+        {
+          "title": "Рис с овощами (адаптация)",
+          "url": "https://lifehacker.ru/recipe/ris-s-brokkoli-i-bolgarskim-percem/"
+        }
+      ]
+    },
+    {
+      "recipe_id": "R18",
+      "name": "Макароны с курицей и сыром",
+      "servings": 2,
+      "cooking_time": 35,
+      "instructions": [
+        "Куриное филе опустить в кипящую воду. Варить при слабом кипении около 20–25 минут до температуры 74 °C в центре самой толстой части.",
+        "Пока варится курица, отварить макароны по инструкции, при желании посолить воду. Слить воду, оставив две столовые ложки отвара.",
+        "Нарезать готовое филе, натереть сыр. Перемешать с горячими макаронами и отваром до расплавления сыра."
+      ],
+      "sources": [
+        {
+          "title": "Макароны с курицей и сыром (адаптация)",
+          "url": "https://kedem.ru/recipe/dishes/makarony-s-kuricej-i-syrom/"
+        }
+      ]
+    },
+    {
+      "recipe_id": "R19",
+      "name": "Картофель с курицей",
+      "servings": 2,
+      "cooking_time": 55,
+      "instructions": [
+        "Разогреть духовку до 200 °C. Очистить картофель и лук, нарезать тонкими ломтиками.",
+        "Выложить овощи в форму, добавить 60 мл воды и по желанию масло и соль. Накрыть фольгой и запекать 15 минут.",
+        "Добавить куриное филе кусочками по 3 см. Запекать ещё 25–30 минут до мягкости картофеля и температуры 74 °C в центре курицы."
+      ],
+      "sources": [
+        {
+          "title": "Картофель с курицей (адаптация)",
+          "url": "https://www.maggi.ru/recipes/kurica-s-kartoshkoy-zapechennaya-v-duhov"
+        }
+      ]
+    },
+    {
+      "recipe_id": "R20",
+      "name": "Омлет с брокколи",
+      "servings": 2,
+      "cooking_time": 20,
+      "instructions": [
+        "Вымыть брокколи, разделить на небольшие соцветия. Отварить 3 минуты в кипящей воде и откинуть на дуршлаг.",
+        "Взбить яйца с молоком, при желании посолить.",
+        "Выложить брокколи на антипригарную сковороду, по желанию смазанную маслом. Влить яичную смесь.",
+        "Готовить под крышкой на слабом огне 8–10 минут до полного схватывания яиц."
+      ],
+      "sources": [
+        {
+          "title": "Омлет с брокколи (адаптация)",
+          "url": "https://cjbars.ru/omlet-iz-brokkoli"
+        }
+      ]
+    },
+    {
+      "recipe_id": "R21",
+      "name": "Брокколи под сыром",
+      "servings": 2,
+      "cooking_time": 30,
+      "instructions": [
+        "Разогреть духовку до 190 °C. Вымыть брокколи и разделить на соцветия.",
+        "Опустить в кипящую воду на 3 минуты, слить воду и переложить брокколи в форму.",
+        "Смазать сметаной, по желанию посолить. Посыпать тёртым сыром и запекать 15–20 минут до румяной корочки."
+      ],
+      "sources": [
+        {
+          "title": "Брокколи под сыром (адаптация)",
+          "url": "https://m.povar.ru/recipes/brokkoli_v_duhovke_so_smetanoi-39356.html"
+        }
+      ]
+    },
+    {
+      "recipe_id": "R22",
+      "name": "Блины на молоке",
+      "servings": 2,
+      "cooking_time": 35,
+      "instructions": [
+        "Взбить яйцо с половиной молока, по желанию добавить соль.",
+        "Постепенно вмешать муку, разбить комочки. Влить оставшееся молоко и 10 мл масла. Оставить на 10 минут.",
+        "Разогреть сковороду и смазать оставшимся маслом. Наливать тесто тонким слоем.",
+        "Жарить каждый блин около минуты с первой стороны и ещё 30–60 секунд со второй до готовности."
+      ],
+      "sources": [
+        {
+          "title": "Блины на молоке (адаптация)",
+          "url": "https://kedem.ru/recipe/bakery/blini/tonkie-bliny-na-moloke/"
+        }
+      ]
+    },
+    {
+      "recipe_id": "R23",
+      "name": "Банановые оладьи",
+      "servings": 2,
+      "cooking_time": 20,
+      "instructions": [
+        "Размять очищенную мякоть спелого банана вилкой.",
+        "Вмешать яйцо, затем муку до получения густого теста.",
+        "Разогреть антипригарную сковороду, по желанию смазать маслом. Выкладывать тесто по столовой ложке.",
+        "Готовить на умеренном огне по 2–3 минуты с каждой стороны, пока середина полностью не пропечётся."
+      ],
+      "sources": [
+        {
+          "title": "Банановые оладьи (адаптация)",
+          "url": "https://www.photorecept.ru/recipe/bananovye-oladi"
+        }
+      ]
+    },
+    {
+      "recipe_id": "R24",
+      "name": "Яблочные оладьи",
+      "servings": 2,
+      "cooking_time": 25,
+      "instructions": [
+        "Вымыть яблоко, удалить сердцевину и крупно натереть мякоть.",
+        "Взбить яйцо с молоком, вмешать муку и тёртое яблоко.",
+        "Выкладывать небольшие порции теста на разогретую антипригарную сковороду, по желанию смазанную маслом.",
+        "Жарить по 3 минуты с каждой стороны на умеренном огне до полной готовности внутри."
+      ],
+      "sources": [
+        {
+          "title": "Яблочные оладьи (адаптация)",
+          "url": "https://www.maggi.ru/recipes/yablochnye-oladi"
+        }
+      ]
+    },
+    {
+      "recipe_id": "R25",
+      "name": "Фруктовый салат",
+      "servings": 2,
+      "cooking_time": 10,
+      "instructions": [
+        "Вымыть фрукты. Очистить апельсин и банан, удалить сердцевину яблока.",
+        "Разделить апельсин на дольки, нарезать их над миской, сохраняя сок.",
+        "Нарезать яблоко кубиками, банан кружочками. Аккуратно перемешать с апельсином и сразу подать."
+      ],
+      "sources": [
+        {
+          "title": "Фруктовый салат (адаптация)",
+          "url": "https://lady.mail.ru/recipe/23786-fruktovyj-salat-iz-bananov-i-jablok/"
+        }
+      ]
     }
   ],
   "recipe_ingredients": [
@@ -488,6 +749,496 @@
       "quantity": 2,
       "unit": "г",
       "required": false
+    },
+    {
+      "recipe_id": "R11",
+      "product_id": "P11",
+      "quantity": 200,
+      "unit": "г",
+      "required": true
+    },
+    {
+      "recipe_id": "R11",
+      "product_id": "P15",
+      "quantity": 180,
+      "unit": "г",
+      "required": true
+    },
+    {
+      "recipe_id": "R11",
+      "product_id": "P05",
+      "quantity": 10,
+      "unit": "г",
+      "required": true
+    },
+    {
+      "recipe_id": "R11",
+      "product_id": "P13",
+      "quantity": 10,
+      "unit": "мл",
+      "required": false
+    },
+    {
+      "recipe_id": "R11",
+      "product_id": "P14",
+      "quantity": 1,
+      "unit": "г",
+      "required": false
+    },
+    {
+      "recipe_id": "R12",
+      "product_id": "P16",
+      "quantity": 250,
+      "unit": "г",
+      "required": true
+    },
+    {
+      "recipe_id": "R12",
+      "product_id": "P03",
+      "quantity": 100,
+      "unit": "г",
+      "required": true
+    },
+    {
+      "recipe_id": "R12",
+      "product_id": "P13",
+      "quantity": 15,
+      "unit": "мл",
+      "required": true
+    },
+    {
+      "recipe_id": "R12",
+      "product_id": "P14",
+      "quantity": 1,
+      "unit": "г",
+      "required": false
+    },
+    {
+      "recipe_id": "R13",
+      "product_id": "P02",
+      "quantity": 3,
+      "unit": "шт.",
+      "required": true
+    },
+    {
+      "recipe_id": "R13",
+      "product_id": "P15",
+      "quantity": 200,
+      "unit": "г",
+      "required": true
+    },
+    {
+      "recipe_id": "R13",
+      "product_id": "P25",
+      "quantity": 40,
+      "unit": "г",
+      "required": true
+    },
+    {
+      "recipe_id": "R13",
+      "product_id": "P05",
+      "quantity": 5,
+      "unit": "г",
+      "required": false
+    },
+    {
+      "recipe_id": "R13",
+      "product_id": "P14",
+      "quantity": 1,
+      "unit": "г",
+      "required": false
+    },
+    {
+      "recipe_id": "R14",
+      "product_id": "P18",
+      "quantity": 200,
+      "unit": "г",
+      "required": true
+    },
+    {
+      "recipe_id": "R14",
+      "product_id": "P07",
+      "quantity": 120,
+      "unit": "г",
+      "required": true
+    },
+    {
+      "recipe_id": "R14",
+      "product_id": "P15",
+      "quantity": 150,
+      "unit": "г",
+      "required": true
+    },
+    {
+      "recipe_id": "R14",
+      "product_id": "P25",
+      "quantity": 40,
+      "unit": "г",
+      "required": true
+    },
+    {
+      "recipe_id": "R14",
+      "product_id": "P14",
+      "quantity": 1,
+      "unit": "г",
+      "required": false
+    },
+    {
+      "recipe_id": "R15",
+      "product_id": "P16",
+      "quantity": 400,
+      "unit": "г",
+      "required": true
+    },
+    {
+      "recipe_id": "R15",
+      "product_id": "P03",
+      "quantity": 80,
+      "unit": "г",
+      "required": true
+    },
+    {
+      "recipe_id": "R15",
+      "product_id": "P04",
+      "quantity": 70,
+      "unit": "г",
+      "required": true
+    },
+    {
+      "recipe_id": "R15",
+      "product_id": "P13",
+      "quantity": 10,
+      "unit": "мл",
+      "required": false
+    },
+    {
+      "recipe_id": "R15",
+      "product_id": "P14",
+      "quantity": 2,
+      "unit": "г",
+      "required": false
+    },
+    {
+      "recipe_id": "R16",
+      "product_id": "P01",
+      "quantity": 140,
+      "unit": "г",
+      "required": true
+    },
+    {
+      "recipe_id": "R16",
+      "product_id": "P18",
+      "quantity": 250,
+      "unit": "г",
+      "required": true
+    },
+    {
+      "recipe_id": "R16",
+      "product_id": "P03",
+      "quantity": 80,
+      "unit": "г",
+      "required": true
+    },
+    {
+      "recipe_id": "R16",
+      "product_id": "P04",
+      "quantity": 60,
+      "unit": "г",
+      "required": true
+    },
+    {
+      "recipe_id": "R16",
+      "product_id": "P13",
+      "quantity": 10,
+      "unit": "мл",
+      "required": false
+    },
+    {
+      "recipe_id": "R16",
+      "product_id": "P14",
+      "quantity": 2,
+      "unit": "г",
+      "required": false
+    },
+    {
+      "recipe_id": "R17",
+      "product_id": "P01",
+      "quantity": 140,
+      "unit": "г",
+      "required": true
+    },
+    {
+      "recipe_id": "R17",
+      "product_id": "P17",
+      "quantity": 130,
+      "unit": "г",
+      "required": true
+    },
+    {
+      "recipe_id": "R17",
+      "product_id": "P19",
+      "quantity": 180,
+      "unit": "г",
+      "required": true
+    },
+    {
+      "recipe_id": "R17",
+      "product_id": "P13",
+      "quantity": 10,
+      "unit": "мл",
+      "required": false
+    },
+    {
+      "recipe_id": "R17",
+      "product_id": "P14",
+      "quantity": 2,
+      "unit": "г",
+      "required": false
+    },
+    {
+      "recipe_id": "R18",
+      "product_id": "P10",
+      "quantity": 160,
+      "unit": "г",
+      "required": true
+    },
+    {
+      "recipe_id": "R18",
+      "product_id": "P18",
+      "quantity": 200,
+      "unit": "г",
+      "required": true
+    },
+    {
+      "recipe_id": "R18",
+      "product_id": "P12",
+      "quantity": 60,
+      "unit": "г",
+      "required": true
+    },
+    {
+      "recipe_id": "R18",
+      "product_id": "P14",
+      "quantity": 2,
+      "unit": "г",
+      "required": false
+    },
+    {
+      "recipe_id": "R19",
+      "product_id": "P09",
+      "quantity": 400,
+      "unit": "г",
+      "required": true
+    },
+    {
+      "recipe_id": "R19",
+      "product_id": "P18",
+      "quantity": 300,
+      "unit": "г",
+      "required": true
+    },
+    {
+      "recipe_id": "R19",
+      "product_id": "P04",
+      "quantity": 80,
+      "unit": "г",
+      "required": true
+    },
+    {
+      "recipe_id": "R19",
+      "product_id": "P13",
+      "quantity": 10,
+      "unit": "мл",
+      "required": false
+    },
+    {
+      "recipe_id": "R19",
+      "product_id": "P14",
+      "quantity": 2,
+      "unit": "г",
+      "required": false
+    },
+    {
+      "recipe_id": "R20",
+      "product_id": "P02",
+      "quantity": 4,
+      "unit": "шт.",
+      "required": true
+    },
+    {
+      "recipe_id": "R20",
+      "product_id": "P19",
+      "quantity": 150,
+      "unit": "г",
+      "required": true
+    },
+    {
+      "recipe_id": "R20",
+      "product_id": "P23",
+      "quantity": 80,
+      "unit": "мл",
+      "required": true
+    },
+    {
+      "recipe_id": "R20",
+      "product_id": "P13",
+      "quantity": 5,
+      "unit": "мл",
+      "required": false
+    },
+    {
+      "recipe_id": "R20",
+      "product_id": "P14",
+      "quantity": 1,
+      "unit": "г",
+      "required": false
+    },
+    {
+      "recipe_id": "R21",
+      "product_id": "P19",
+      "quantity": 350,
+      "unit": "г",
+      "required": true
+    },
+    {
+      "recipe_id": "R21",
+      "product_id": "P12",
+      "quantity": 80,
+      "unit": "г",
+      "required": true
+    },
+    {
+      "recipe_id": "R21",
+      "product_id": "P25",
+      "quantity": 80,
+      "unit": "г",
+      "required": true
+    },
+    {
+      "recipe_id": "R21",
+      "product_id": "P14",
+      "quantity": 1,
+      "unit": "г",
+      "required": false
+    },
+    {
+      "recipe_id": "R22",
+      "product_id": "P24",
+      "quantity": 110,
+      "unit": "г",
+      "required": true
+    },
+    {
+      "recipe_id": "R22",
+      "product_id": "P23",
+      "quantity": 250,
+      "unit": "мл",
+      "required": true
+    },
+    {
+      "recipe_id": "R22",
+      "product_id": "P02",
+      "quantity": 1,
+      "unit": "шт.",
+      "required": true
+    },
+    {
+      "recipe_id": "R22",
+      "product_id": "P13",
+      "quantity": 15,
+      "unit": "мл",
+      "required": true
+    },
+    {
+      "recipe_id": "R22",
+      "product_id": "P14",
+      "quantity": 1,
+      "unit": "г",
+      "required": false
+    },
+    {
+      "recipe_id": "R23",
+      "product_id": "P21",
+      "quantity": 180,
+      "unit": "г",
+      "required": true
+    },
+    {
+      "recipe_id": "R23",
+      "product_id": "P02",
+      "quantity": 1,
+      "unit": "шт.",
+      "required": true
+    },
+    {
+      "recipe_id": "R23",
+      "product_id": "P24",
+      "quantity": 70,
+      "unit": "г",
+      "required": true
+    },
+    {
+      "recipe_id": "R23",
+      "product_id": "P13",
+      "quantity": 5,
+      "unit": "мл",
+      "required": false
+    },
+    {
+      "recipe_id": "R24",
+      "product_id": "P20",
+      "quantity": 150,
+      "unit": "г",
+      "required": true
+    },
+    {
+      "recipe_id": "R24",
+      "product_id": "P02",
+      "quantity": 1,
+      "unit": "шт.",
+      "required": true
+    },
+    {
+      "recipe_id": "R24",
+      "product_id": "P24",
+      "quantity": 120,
+      "unit": "г",
+      "required": true
+    },
+    {
+      "recipe_id": "R24",
+      "product_id": "P23",
+      "quantity": 80,
+      "unit": "мл",
+      "required": true
+    },
+    {
+      "recipe_id": "R24",
+      "product_id": "P13",
+      "quantity": 10,
+      "unit": "мл",
+      "required": false
+    },
+    {
+      "recipe_id": "R25",
+      "product_id": "P20",
+      "quantity": 150,
+      "unit": "г",
+      "required": true
+    },
+    {
+      "recipe_id": "R25",
+      "product_id": "P21",
+      "quantity": 120,
+      "unit": "г",
+      "required": true
+    },
+    {
+      "recipe_id": "R25",
+      "product_id": "P22",
+      "quantity": 160,
+      "unit": "г",
+      "required": true
     }
   ]
 }
