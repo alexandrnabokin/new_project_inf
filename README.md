@@ -35,6 +35,14 @@
 │   └── ilyas_photos/          # тестовые фотографии (или ссылка на архив)
 ├── models/
 │   └── README.md              # ссылки на веса и инструкции по загрузке
+├──qwen-vl-project/
+|  ├── qwen_vl.py              # Загрузка модели и метод ask()
+|  ├── model_revision.txt      # Точный коммит модели на Hugging Face
+|  ├── requirements.txt        # Прямые зависимости с версиями
+|  ├── requirements.lock.txt   # Полный список зависимостей, создаётся после установки
+|  ├── example.py              # Пример вызова модуля
+|  └── photos/
+|   └── example.jpg            # фотография для проверки
 ├── notebooks/
 │   └── comparison.ipynb       # сравнение метрик и визуализация результатов
 ├── src/
